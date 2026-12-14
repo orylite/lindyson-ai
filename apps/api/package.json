@@ -61,7 +61,7 @@
     "file-type": "22.1.1",
     "ipaddr.js": "2.5.0",
     "nanoid": "^6.0.2",
-    "node-html-parser": "^9.0.4",
+    "node-html-parser": "^9.0.22",
     "oidc-provider": "9.12.2",
     "pg": "^8.23.1",
     "sharp": "0.35.5",
